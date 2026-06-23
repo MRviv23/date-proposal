@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Date Proposal ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Step 1 -->
+    <div id="step1">
+        <h1>Will You Go On A Date With Me? ❤️</h1>
+
+        <button onclick="showCalendar()">Yes 😍</button>
+        <button id="noBtn">No 😢</button>
+    </div>
+
+    <!-- Step 2 -->
+    <div id="step2" class="hidden">
+        <h2>Select Our Date 📅</h2>
+        <input type="date" id="date">
+        <br><br>
+        <button onclick="showTime()">Next</button>
+    </div>
+
+    <!-- Step 3 -->
+    <div id="step3" class="hidden">
+        <h2>Choose Time ⏰</h2>
+
+        <button onclick="selectTime('Morning 🌅')">
+            Morning
+        </button>
+
+        <button onclick="selectTime('Evening 🌇')">
+            Evening
+        </button>
+
+        <button onclick="selectTime('Night 🌙')">
+            Night
+        </button>
+    </div>
+
+    <!-- Step 4 -->
+    <div id="step4" class="hidden">
+        <h2>What Should We Do? ❤️</h2>
+
+        <button onclick="finish('Movie 🎬')">
+            Movie
+        </button>
+
+        <button onclick="finish('Lunch 🍕')">
+            Lunch
+        </button>
+
+        <button onclick="finish('Shopping 🛍️')">
+            Shopping
+        </button>
+    </div>
+
+    <!-- Final -->
+    <div id="final" class="hidden">
+        <h1>I LOVE YOU ❤️</h1>
+
+        <div id="result"></div>
+
+        <p>
+            "Every moment with you becomes a beautiful memory."
+        </p>
+
+        <p>
+            "You are my today and all of my tomorrows."
+        </p>
+
+        <p>
+            "The best thing to hold onto in life is each other."
+        </p>
+
+        <h2>Can't Wait To See You ❤️</h2>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
